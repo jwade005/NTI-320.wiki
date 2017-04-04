@@ -44,3 +44,4 @@ CGI Configuration File location:
 
     /usr/local/nagios/etc/cgi.cfg
 
+CGI Configuration File Options: https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/configcgi.html
