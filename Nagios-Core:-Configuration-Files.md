@@ -4,7 +4,10 @@
 
 The main configuration file contains a number of directives that affect how the Nagios Core daemon operates. This config file is read by both the Nagios Core daemon and the CGIs. This is where you're going to want to get started in your configuration adventures.
 
+Main Config File Location:
+    /usr/local/nagios/etc/nagios.cfg
 
+Main Config File Options: https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/4/en/configmain.html
 
 ## Resource File(s)
 
