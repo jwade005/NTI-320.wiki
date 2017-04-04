@@ -1,12 +1,12 @@
-## List of Configuration Files and Where to find them
+# List of Configuration Files and Where to find them
 
-# Main Configuration File
+## Main Configuration File
 
 The main configuration file contains a number of directives that affect how the Nagios Core daemon operates. This config file is read by both the Nagios Core daemon and the CGIs. This is where you're going to want to get started in your configuration adventures.
 
 
 
-# Resource File(s)
+## Resource File(s)
 
 Resource files can be used to store user-defined macros. The main point of having resource files is to use them to store sensitive configuration information (like passwords), without making them available to the CGIs.
 
@@ -14,7 +14,7 @@ You can specify one or more optional resource files by using the resource_file d
 
 
 
-# Object Definition Files
+## Object Definition Files
 
 Object definition files are used to define hosts, services, hostgroups, contacts, contact groups, commands, etc. This is where you define all the things you want monitor and how you want to monitor them.
 
@@ -22,7 +22,7 @@ You can specify one or more object definition files by using the cfg_file and/or
 
 
 
-# CGI Configuration File
+## CGI Configuration File
 
 The CGI configuration file contains a number of directives that affect the operation of the CGIs. It also contains a reference the main configuration file, so the CGIs know how you've configured Nagios and where your object defintions are stored.
 
