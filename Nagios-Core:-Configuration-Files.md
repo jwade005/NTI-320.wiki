@@ -17,9 +17,11 @@ Resource files can be used to store user-defined macros. The main point of havin
 You can specify one or more optional resource files by using the resource_file directive in your main configuration file.
 
 Format:
+
     resource_file=<file_name>
 
 Example:
+
     resource_file=/usr/local/nagios/etc/resource.cfg
 
 This is used to specify an optional resource file that can contain $USERn$ macro definitions. $USERn$ macros are useful for storing usernames, passwords, and items commonly used in command definitions (like directory paths). The CGIs will not attempt to read resource files, so you can set restrictive permissions (600 or 660) on them to protect sensitive information. You can include multiple resource files by adding multiple resource_file statements to the main config file - Nagios will process them all. See the sample resource.cfg file in the sample-config/ subdirectory of the Nagios distribution for an example of how to define $USERn$ macros.
