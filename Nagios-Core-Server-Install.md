@@ -1,6 +1,6 @@
 ## How to Install Nagios Core Server from Source
 
-#!/bin/bash
+    #!/bin/bash
 
 #nagios core server install from source
 #***** run as root *****
@@ -64,6 +64,3 @@ chkconfig --add httpd
 chkconfig --level 35 httpd on
 
 #login to the nagios web interface at http://<your.nagios.server.ip>/nagios; u/n: nagiosadmin and password created earlier
-
-
-
