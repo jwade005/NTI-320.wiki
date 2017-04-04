@@ -32,7 +32,9 @@ Object definition files are used to define hosts, services, hostgroups, contacts
 
 You can specify one or more object definition files by using the cfg_file and/or cfg_dir directives in your main configuration file.
 
+Object Definition Files location:
 
+    /usr/local/nagios/etc/objects/
 
 ## CGI Configuration File
 
