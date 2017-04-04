@@ -40,3 +40,7 @@ Object Definition Files location:
 
 The CGI configuration file contains a number of directives that affect the operation of the CGIs. It also contains a reference the main configuration file, so the CGIs know how you've configured Nagios and where your object defintions are stored.
 
+CGI Configuration File location:
+
+    /usr/local/nagios/etc/cgi.cfg
+
