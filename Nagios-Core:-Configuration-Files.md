@@ -1,4 +1,4 @@
-# List of Configuration Files and Where to find them
+# Configuration Files and Where to Find Them
 
 ## Main Configuration File
 
