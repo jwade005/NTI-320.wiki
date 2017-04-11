@@ -1,3 +1,3 @@
 # Welcome to jwade005's NTI-320 wiki!
-![](http://www.fredzone.org/wp-content/uploads/2015/12/star-wars-ascii.jpg)
+![](https://s-media-cache-ak0.pinimg.com/736x/d1/65/db/d165dbb295c3418840cf035eb0cca617.jpg)
 
