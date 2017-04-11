@@ -19,7 +19,7 @@
     systemctl start httpd
 
     #set nagios admin password
-    htpasswd /etc/nagios/passwd nagiosadmin P@ssw0rd1
+    htpasswd -b /etc/nagios/passwd nagiosadmin P@ssw0rd1
 
     #install plugins
     yum install nagios-plugins-all
@@ -37,14 +37,14 @@
     chkconfig nagios on
 
     #adjust nrpe allowed_hosts
-    sed -i 's,allowed_hosts=127.0.0.1,allowed_hosts=127.0.0.1,10.138.0.0\/24,g' /etc/nagios/nrpe.cfg
+    sed -i 's,allowed_hosts=127.0.0.1,allowed_hosts=127.0.0.1\,10.138.0.0\/24,g' /etc/nagios/nrpe.cfg
     sed -i 's,dont_blame_nrpe=0,dont_blame_nrpe=1,g' /etc/nagios/nrpe.cfg
 
     #create remote monitoring configuration
     cd /etc/nagios/conf.d
     touch test-1-nti320.cfg
 
-    echo "# Define a host for the test-1-nti320 machine
+    echo '# Define a host for the test-1-nti320 machine
 
     define host{
             use                     linux-server            ; Name of host template to use
@@ -64,7 +64,7 @@
     ###############################################################################
     ###############################################################################
 
-    # Define a service to "ping" the test-1-nti320 machine
+    # Define a service to ping the test-1-nti320 machine
 
     define service{
             use                             generic-service         ; Name of service template to use
@@ -137,22 +137,22 @@
             check_command			              check_ssh
             notifications_enabled		        0
             }
-    " >> test-1-nti320.cfg
+    ' >> test-1-nti320.cfg
 
     #isntall nrpe plugin for remote monitoring
     yum -y install check_nrpe
 
     #add check_nrpe command definition
-    echo "# check_nrpe command definition
+    echo '# check_nrpe command definition
     define command{
             command_name check_nrpe
             command_line $USER1$/check_nrpe -H $HOSTADDRESS$ -c $ARG1$
     }
-    " >> /etc/nagios/objects/commands.cfg
+    ' >> /etc/nagios/objects/commands.cfg
 
     #adjust built-in command definitions in nrpe.cfg
-    sed -i "215i 'command[check_disk]=\/usr\/lib64\/nagios\/plugins\/check_disk -w 20% -c 10% -p \/dev\/sda1'," /etc/nagios/nrpe.cfg
-    sed -i "216i 'command[check_procs]=\/usr\/lib64\/nagios\/plugins\/check_procs -w 150 -c 200'," /etc/nagios/nrpe.cfg
+    sed -i "215i 'command[check_disk]=\/usr\/lib64\/nagios\/plugins\/check_disk -w 20% -c 10% -p \/dev\/sda1" /etc/nagios/nrpe.cfg
+    sed -i "216i 'command[check_procs]=\/usr\/lib64\/nagios\/plugins\/check_procs -w 150 -c 200" /etc/nagios/nrpe.cfg
 
     #restart nagios and nrpe services
     systemctl restart nrpe
