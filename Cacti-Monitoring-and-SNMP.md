@@ -52,4 +52,25 @@ SNMP can be tested by running the snmpwalk command. If SNMP has been successfull
 
     snmpwalk -c myCommunity <server.ip.address> -v2c
 
+This command will generate a lot of output. This is a sample from the beginning of the output:
+
+    SNMPv2-MIB::sysDescr.0 = STRING: Linux cacti-a 3.10.0-514.10.2.el7.x86_64 #1 SMP Fri Mar 3 00:04:05 UTC 2017 x86_64
+    SNMPv2-MIB::sysObjectID.0 = OID: NET-SNMP-MIB::netSnmpAgentOIDs.10
+    DISMAN-EVENT-MIB::sysUpTimeInstance = Timeticks: (9932560) 1 day, 3:35:25.60
+    SNMPv2-MIB::sysContact.0 = STRING: root@localhost
+    SNMPv2-MIB::sysName.0 = STRING: cacti-a
+    SNMPv2-MIB::sysLocation.0 = STRING: Unknown
+    SNMPv2-MIB::sysORLastChange.0 = Timeticks: (4) 0:00:00.04
+    SNMPv2-MIB::sysORID.1 = OID: SNMP-MPD-MIB::snmpMPDCompliance
+    SNMPv2-MIB::sysORID.2 = OID: SNMP-USER-BASED-SM-MIB::usmMIBCompliance
+    SNMPv2-MIB::sysORID.3 = OID: SNMP-FRAMEWORK-MIB::snmpFrameworkMIBCompliance
+    SNMPv2-MIB::sysORID.4 = OID: SNMPv2-MIB::snmpMIB
+    SNMPv2-MIB::sysORID.5 = OID: TCP-MIB::tcpMIB
+    SNMPv2-MIB::sysORID.6 = OID: IP-MIB::ip
+    SNMPv2-MIB::sysORID.7 = OID: UDP-MIB::udpMIB
+    SNMPv2-MIB::sysORID.8 = OID: SNMP-VIEW-BASED-ACM-MIB::vacmBasicGroup
+    SNMPv2-MIB::sysORID.9 = OID: SNMP-NOTIFICATION-MIB::snmpNotifyFullCompliance
+    SNMPv2-MIB::sysORID.10 = OID: NOTIFICATION-LOG-MIB::notificationLogMIB
+    SNMPv2-MIB::sysORDescr.1 = STRING: The MIB for Message Processing and Dispatching.
+    SNMPv2-MIB::sysORDescr.2 = STRING: The management information definitions for the SNMP User-based Security Model.
 
