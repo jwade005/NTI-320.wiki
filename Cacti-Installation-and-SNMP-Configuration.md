@@ -105,5 +105,5 @@
 
 ## test config with client ip - success will generate a lot of output
 
-    snmpwalk -c myCommunity <client.ip address> -v2c
+    snmpwalk -c myCommunity <client.ip.address> -v2c
 
