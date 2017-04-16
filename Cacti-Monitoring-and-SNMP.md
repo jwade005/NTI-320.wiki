@@ -22,3 +22,32 @@ http://www.net-snmp.org/docs/man/snmpwalk.html
 
 ## 3) Creating graphs in Cacti:
 
+### To install SNMP tools and libraries, run the following command.
+
+    sudo yum install net-snmp
+
+### Then edit an SNMP config file like the following.
+
+    vim /etc/snmp/snmpd.conf
+
+
+    # A user 'myUser' is being defined with the community string 'myCommunity' and source network 172.17.1.0/24
+    com2sec myUser 172.17.1.0/24 myCommunity
+
+    # myUser is added into the group 'myGroup' and the permission of the group is defined
+    group    myGroup    v1        myUser
+    group    myGroup    v2c        myUser
+    view all included .1
+    access myGroup    ""    any    noauth     exact    all    all    none
+
+### Restart snmpd service, and add it to startup service list
+
+    service snmpd restart
+    chkconfig snmpd on
+
+### Testing SNMP
+SNMP can be tested by running the snmpwalk command. If SNMP has been successfully configured, this command will generate a ton of output.
+
+    snmpwalk -c myCommunity <server.ip.address> -v2c
+
+
