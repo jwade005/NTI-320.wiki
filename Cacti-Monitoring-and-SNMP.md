@@ -74,3 +74,6 @@ This command will generate a lot of output. This is a sample from the beginning 
     SNMPv2-MIB::sysORDescr.1 = STRING: The MIB for Message Processing and Dispatching.
     SNMPv2-MIB::sysORDescr.2 = STRING: The management information definitions for the SNMP User-based Security Model.
 
+### Log in to Cacti and Add a Device
+
+![](https://www.facebook.com/photo.php?fbid=10212555136532693&set=a.1158610804745.2024720.1212011831&type=3)
