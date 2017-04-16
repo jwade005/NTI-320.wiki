@@ -111,6 +111,20 @@ This command will generate a lot of output. This is a sample from the beginning 
 
 ![](https://lh3.googleusercontent.com/eorU69KcfL415CMAhApRLBI0oQPNWUeanI4nE1CFRTd79Ht86SB3MRNtD4E9US5GUrAYD2wl1W6Qzc_hMwr-nemdGgJY9vbv81zWmMTHJxq86zYMZp63xxqm_nRU2bSUCUlSVRmbQ__eb3aLm2cjuSXBqyzFlm_eJa7VVCHZ9VtZPJ7Qa0q1HR0nQZLnH71jYjmVh_NP6ZOdV10TYEw3BiyZXiy9P2UGztcN6RHmLqY2C7wwwu9sCgIyS55yWQ_mlqiUNqaPuD2w5dUM-Xuz0s9Lg3LonQtHDimSWCEcrhQQ3RMpaWSpkGmt7X61NotMtF8xChpdwF8TBtTLwkTLgvJ4cFc1IeBau-xNK5yxwt2G2HGgFegS5Vx4xpyDey7tGLKclylqoL22IBek1SZqB3RXwqIRo2lIPEP-sDyCaF2G28klCcy2WcpMU6CWk1Vo9aLYNXc9ETe08TrruNTCYedGvVbXYFjdUocZJAFrYyJrejGXa_A9lC2Y6G9Gw8a6D9Jzizamz3I3pv-aeTEdXNA1HzwdB8Qhb-ed9u6iNQquuj0hA8tu5ea5NsWcB4qf3AY5Lurud-j-OFWKAqII0pXVgp9lt7ZFwqq8r_j34qOCVQPERqA=w2798-h1622-no)
 
-* Finally, you can see your graphs by clicking 'Graphs' above the sidebar. The graphs will take a while to populate and there is no way to speed this up. Patience is a virtue....
+* **Finally, you can see your graphs by clicking 'Graphs' above the sidebar. The graphs will take a while to populate and there is no way to speed this up. Patience is a virtue....**
 
 ![](https://lh3.googleusercontent.com/tKvhvnxP_zwtU6er6TcLnpkXFd2ok7nej63Pm0KT_fcmWfMIrpwLT_dKwy9gsWo5sLI6WX6WnAV-JNVwMRFym-p9dCuzvMkymwRtnli2cvcI7lhY-GIeBD0YMQFyZYgTVVe1IysPKj_ZdkChochnfa9RYk64RnFLh39ZvK4xWm0Jqmq_VoPiv_KVFVU3yIkeCbqIaV2k01DuXBBDirBEZPGPF6WXKsNA0Ph_qf3Cm6pG_Wnp7dzVf1wNgJLQw43x9DOOqUOllGKMbOsOcS9zqViD4Wf1WuNL4Lv0IItMZd761lE_P9L78UfkNBeiA88_-9pm_rxf5Jmet9gBVFzHzD_Df6ixHOAsQPGNnaghLB50KqMlriJkjcxpVbbOy12JdC_lqKWEIFSBBE2gI-HzF7aH_KK7FHBx47fP0w9eY-AYt5-Hl-QRyKUCVUSsWlnEYM7J78_v28mOhC5mxBz14G1u0n_FdrfPo0Izr8aMAaeJZE58uRTQZyMz2XL4-ur7lktB6NAhWLCPHS0OSvDx3gVQL5B2pfKCj7JDbJFCPdlgVa-emLj8avSeSMCS6QEdXZgR6i55G7fOB7J8Me9tTBqmYdF6mQxiPlP-lWuPRd_SlqMt3pw=w2788-h1574-no)
+
+
+## A lot of information can be found at the Cacti Group website:
+
+http://www.cacti.net
+
+## Support
+
+# Documentation:  http://www.cacti.net/documentation.php
+# Forums:         http://forums.cacti.net
+# Mailing Lists   http://lists.sourceforge.net/lists/listinfo/cacti-announce
+                  http://lists.sourceforge.net/lists/listinfo/cacti-user
+
+
