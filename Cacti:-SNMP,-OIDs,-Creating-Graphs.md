@@ -104,7 +104,7 @@ This command will generate a lot of output. This is a sample from the beginning 
 
 **After specifying the templates you want to use, click 'save.'**
 
-* **Then, we proceed to creating the graphs. Click "Create Graphs for this Host" in the top right corner.**
+* **Then, we proceed to creating the graphs. Click "Create Graphs for this Device" in the top right corner.**
 
 ![](https://lh3.googleusercontent.com/ibSYOGv3qyIKOTlJWj82F_l6WtB6qfzzYatbxbGXxWz9C4Tsp5bkH0QevMPwuxWO9pcjO8pFoofpi2GF55kPdcrg7spDv-7mogGAXsHPdj39ktvZC9wRz3jkjBZHRn5MyNn8MrEnKKY0YPAu1EtNFp_l1y5geGouhYGBz79dRaGfOzjMSvC3a5PghsR_9YcwlGflx-DcxWWohMb3KRMixEmQAiwUFYOZ42Hp_pzpwuKf39CQ_s5LPt8Ocg9YjRfQDw8w-zgDx7_oqVfXN2FZmin08w4fNJkUdR1FlqirlG3t5w_dNJB_3ka5T9W4cjgn54BqNppRKoWdN0PrPwveIhKSLY_D5I8twZ7Z2msgBqOLw4EZnIr0v6o3D5mjnTmJgjGqzZnbomhtG-fwyZPIPu-RKbxiE3foz0A5ouRexJ_mxY2TGiFE00avGCiqw3hUEOOz5B3aAnRwVtlTKlBKIDAEF1QtQk7CT3TnJS4nXCjbPr5vRm25b0XDrJju81i_n3pZfIjkhCmS7KSNGZugO5TAGa5jZWIcKSu43WdmPADHROAFAAThso7_17OrpFz8GHmciiJJzgwQZnAcswzTRN0u1wk0ABDhOLU3AQHOaqPD8sA=w588-h276-no)
 
