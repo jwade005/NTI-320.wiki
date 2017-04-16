@@ -122,9 +122,17 @@ http://www.cacti.net
 
 ## Support
 
-# Documentation:  http://www.cacti.net/documentation.php
-# Forums:         http://forums.cacti.net
-# Mailing Lists   http://lists.sourceforge.net/lists/listinfo/cacti-announce
-                  http://lists.sourceforge.net/lists/listinfo/cacti-user
+# Documentation:  
+
+http://www.cacti.net/documentation.php
+
+# Forums:         
+
+http://forums.cacti.net
+
+# Mailing Lists   
+
+http://lists.sourceforge.net/lists/listinfo/cacti-announce
+http://lists.sourceforge.net/lists/listinfo/cacti-user
 
 
