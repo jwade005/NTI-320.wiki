@@ -31,11 +31,13 @@ http://www.net-snmp.org/docs/man/snmpwalk.html
     vim /etc/snmp/snmpd.conf
 
 
-    # A user 'myUser' is being defined with the community string 'myCommunity' and source network 172.17.1.0/24
-    com2sec myUser 172.17.1.0/24 myCommunity
+    # A user 'myUser' is being defined with the community string 'myCommunity' and source network 10.138.0.0/24
+    
+    com2sec myUser 10.138.0.0/24 myCommunity
 
     # myUser is added into the group 'myGroup' and the permission of the group is defined
-    group    myGroup    v1        myUser
+    
+    group    myGroup    v1         myUser
     group    myGroup    v2c        myUser
     view all included .1
     access myGroup    ""    any    noauth     exact    all    all    none
