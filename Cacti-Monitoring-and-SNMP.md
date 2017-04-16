@@ -13,7 +13,7 @@ OIDs or Object Identifiers uniquely identify manged objects in a Management Info
 
 The following command can be used to view the OIDs on a server with net-snap tools installed:
 
-    snmpwalk -v 2c -c public <server.ip.address> | grep oid
+    snmpwalk -c public <server.ip.address> -v2c | grep oid
 
 ### For more information on the 'snmpwalk' command visit: 
 
@@ -21,5 +21,4 @@ http://www.net-snmp.org/docs/man/snmpwalk.html
 
 
 ## 3) Creating graphs in Cacti:
-
 
