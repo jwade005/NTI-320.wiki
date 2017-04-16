@@ -20,13 +20,19 @@ The following command can be used to view the OIDs on a server with net-snap too
 http://www.net-snmp.org/docs/man/snmpwalk.html
 
 
-## 3) Creating graphs in Cacti:
+## 3) Creating graphs in Cacti on a new client:
 
-### To install SNMP tools and libraries, run the following command.
+### To install SNMP tools, run the following command.
 
     sudo yum install net-snmp
 
-### Then edit an SNMP config file like the following.
+### Copy snmp file and create a new one.
+
+    mv /etc/snmp/snmpd.conf /etc/snmp/snmpd.conf.orig
+    touch /etc/snmp/snmpd.conf
+
+
+### Then edit an SNMP config to look like the following.
 
     vim /etc/snmp/snmpd.conf
 
@@ -48,6 +54,7 @@ http://www.net-snmp.org/docs/man/snmpwalk.html
     chkconfig snmpd on
 
 ### Testing SNMP
+
 SNMP can be tested by running the snmpwalk command. If SNMP has been successfully configured, this command will generate a ton of output.
 
     snmpwalk -c myCommunity <server.ip.address> -v2c
