@@ -11,7 +11,7 @@ SNMP is the Simple Network Management Protocol. It is part of the TCP/IP network
 
 OIDs or Object Identifiers uniquely identify manged objects in a Management Information Base hierarchy. MIBs are accessed using SNMP. This can be depicted as a tree, the levels of which are assigned by different organizations. Top level MIB object IDs (OIDs) belong to different standard organizations. Vendors define private branches including managed objects for their own products.
 
-The following command can be used to view the OIDs on a server with net-snap tools installed:
+The following command can be used to view the OIDs on a server with net-snmp tools installed:
 
     snmpwalk -c public <server.ip.address> -v2c | grep oid
 
