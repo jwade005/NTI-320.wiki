@@ -15,7 +15,7 @@ The following command can be used to view the OIDs on a server with net-snap too
 
     snmpwalk -v 2c -c public <server.ip.address> | grep oid
 
-### For more information on the snmpwalk command visit: 
+### For more information on the 'snmpwalk' command visit: 
 
 http://www.net-snmp.org/docs/man/snmpwalk.html
 
