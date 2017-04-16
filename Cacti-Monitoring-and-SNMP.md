@@ -76,4 +76,4 @@ This command will generate a lot of output. This is a sample from the beginning 
 
 ### Log in to Cacti and Add a Device
 
-![](https://www.facebook.com/photo.php?fbid=10212555136532693&set=a.1158610804745.2024720.1212011831&type=3)
+![](https://lh3.googleusercontent.com/ZrsbQmPT_NQ2FXhsW-KoBRJ1GqYPiP1ZEpO0LxPD-DmE0X1MHnp2fAEHklukGz2oolxBFC_fmx-FoCjpcl0j9-Sk8NVHt-HYr5R_ppVZiS_p0uzusJDPfYrsP0ywrDaXPbFR8NpBxc1VjcKv6XkG2A5bjybDXbyPW1Uq2cSzGXyvQyNYv_g_WZGUSQEShaOmCtARnLasx1zWUYNgkOfjTWBsXS1gdzGtyoa5jiOgiUL29i7i8u8-xTEAealJ9bwVIUZXDN_-zhGvF4ds67X8HjCUSNyID5gGWGPkzeV54cQ43FSsO4_ZhZZlSeZjiVY4jECsEZ12CMVTiibrn0JsPF6QvneH5t6-qrX-u3eXYN1xQaGnkazOZET5VGUaHVnpSOD7aKo5506SYem_f0tDO-QiL_hNrAAAOlXWp7XwqoxcMw7lK9q1YGY4fXGApD5y1-SVzn9WR9ngV4U36qccKTpGdYHDJbm0QzcudV7yFwpoZK5Xcp3jeUHXAzyeQPBUHU5KmQ5E1il8JxiQtOTKaryxZD_OkhM8ytltjMepPqnDP5KBTffES8toWOkwQwqmUrS4KhcKLYuxFfnjNlqqoLi0fV4AvIG5aLooqOEa5wyU1uj9QJM=w1920-h1080-no)
