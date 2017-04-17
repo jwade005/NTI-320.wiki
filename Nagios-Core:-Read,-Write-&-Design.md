@@ -153,7 +153,7 @@ Inside the `/etc/nagios/nagios.cfg` file, there is a section like the following:
 
     cfg_dir=/etc/nagios/conf.d
 
-It allows you to specify locations for your object, host, and command definitions. You can also specify directories for types of hosts to be monitored and even locations with host subdirectories. Here is an example of the directory structure:
+It allows you to specify locations for your object, host, and command definitions. You can also specify directories for types of hosts to be monitored and even locations with host subdirectories. Here is an example of the organized directory structure with locations in Atlanta and Seattle:
 
     [root@nagios-a nagios]# tree
     .
@@ -165,13 +165,58 @@ It allows you to specify locations for your object, host, and command definition
     ├── nrpe.cfg
     ├── objects
     │   ├── commands.cfg
-    │   ├── contacts.cfg
-    │   ├── localhost.cfg
-    │   ├── printer.cfg
-    │   ├── switch.cfg
-    │   ├── templates.cfg
-    │   ├── timeperiods.cfg
-    │   └── windows.cfg
+    │   ├── atlanta
+    │   │   ├── contacts.cfg
+    │   │   ├── localhost.cfg
+    │   │   ├── printers
+    │   │       └── reception_printer.cfg
+    │   │       └── 1st_floor_printer.cfg
+    │   │       └── mailroom_printer.cfg
+    │   │       └── 2nd_floor_printer.cfg
+    │   │   ├── switches
+    │   │       └── switch1.cfg
+    │   │       └── switch2.cfg
+    │   │       └── switch3.cfg
+    │   │       └── switch4.cfg
+    │   │   ├── servers
+    │   │       └── server-1st-floor.cfg
+    │   │       └── server-2nd-floor.cfg
+    │   │       └── server-test.cfg
+    │   │       └── server-website.cfg
+    │   │       └── server-nfs.cfg
+    │   │   ├── commands.cfg
+    │   │   └── windows
+    │   │       └── host1.cfg
+    │   │       └── reception2.cfg
+    │   │       └── host3.cfg
+    │   │       └── host4.cfg
+    │   ├── seattle
+    │   │   ├── contacts.cfg
+    │   │   ├── localhost.cfg
+    │   │   ├── printers
+    │   │       └── reception_printer.cfg
+    │   │       └── 1st_floor_printer.cfg
+    │   │       └── mailroom_printer.cfg
+    │   │       └── 2nd_floor_printer.cfg
+    │   │   ├── switches
+    │   │       └── switch1.cfg
+    │   │       └── switch2.cfg
+    │   │       └── switch3.cfg
+    │   │       └── switch4.cfg
+    │   │   ├── servers
+    │   │       └── server-1st-floor.cfg
+    │   │       └── server-2nd-floor.cfg
+    │   │       └── server-test.cfg
+    │   │       └── server-website.cfg
+    │   │       └── server-nfs.cfg
+    │   │   ├── commands.cfg
+    │   │   └── windows
+    │   │       └── host1.cfg
+    │   │       └── reception2.cfg
+    │   │       └── host3.cfg
+    │   │       └── host4.cfg
     ├── passwd
     └── private
         └── resource.cfg
+
+## Keep in mind, the directories would need to be specified on the `nagios.cfg` file.
