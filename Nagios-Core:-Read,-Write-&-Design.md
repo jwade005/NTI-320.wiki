@@ -171,21 +171,21 @@ It allows you to specify locations for your object, host, and command definition
     │   │   ├── contacts.cfg
     │   │   ├── localhost.cfg
     │   │   ├── printers
-    │   │       └── reception_printer.cfg
-    │   │       └── 1st_floor_printer.cfg
-    │   │       └── mailroom_printer.cfg
-    │   │       └── 2nd_floor_printer.cfg
+    │   │   │   └── reception_printer.cfg
+    │   │   │   └── 1st_floor_printer.cfg
+    │   │   │   └── mailroom_printer.cfg
+    │   │   │   └── 2nd_floor_printer.cfg
     │   │   ├── switches
-    │   │       └── switch1.cfg
-    │   │       └── switch2.cfg
-    │   │       └── switch3.cfg
-    │   │       └── switch4.cfg
+    │   │   │   └── switch1.cfg
+    │   │   │   └── switch2.cfg
+    │   │   │   └── switch3.cfg
+    │   │   │   └── switch4.cfg
     │   │   ├── servers
-    │   │       └── server-1st-floor.cfg
-    │   │       └── server-2nd-floor.cfg
-    │   │       └── server-test.cfg
-    │   │       └── server-website.cfg
-    │   │       └── server-nfs.cfg
+    │   │   │   └── server-1st-floor.cfg
+    │   │   │   └── server-2nd-floor.cfg
+    │   │   │   └── server-test.cfg
+    │   │   │   └── server-website.cfg
+    │   │   │   └── server-nfs.cfg
     │   │   ├── commands.cfg
     │   │   └── windows
     │   │       └── host1.cfg
@@ -196,21 +196,21 @@ It allows you to specify locations for your object, host, and command definition
     │   │   ├── contacts.cfg
     │   │   ├── localhost.cfg
     │   │   ├── printers
-    │   │       └── reception_printer.cfg
-    │   │       └── 1st_floor_printer.cfg
-    │   │       └── mailroom_printer.cfg
-    │   │       └── 2nd_floor_printer.cfg
+    │   │   │   └── reception_printer.cfg
+    │   │   │   └── 1st_floor_printer.cfg
+    │   │   │   └── mailroom_printer.cfg
+    │   │   │   └── 2nd_floor_printer.cfg
     │   │   ├── switches
-    │   │       └── switch1.cfg
-    │   │       └── switch2.cfg
-    │   │       └── switch3.cfg
-    │   │       └── switch4.cfg
+    │   │   │   └── switch1.cfg
+    │   │   │   └── switch2.cfg
+    │   │   │   └── switch3.cfg
+    │   │   │   └── switch4.cfg
     │   │   ├── servers
-    │   │       └── server-1st-floor.cfg
-    │   │       └── server-2nd-floor.cfg
-    │   │       └── server-test.cfg
-    │   │       └── server-website.cfg
-    │   │       └── server-nfs.cfg
+    │   │   │   └── server-1st-floor.cfg
+    │   │   │   └── server-2nd-floor.cfg
+    │   │   │   └── server-test.cfg
+    │   │   │   └── server-website.cfg
+    │   │   │   └── server-nfs.cfg
     │   │   ├── commands.cfg
     │   │   └── windows
     │   │       └── host1.cfg
