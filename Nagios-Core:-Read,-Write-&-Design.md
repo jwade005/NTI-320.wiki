@@ -15,6 +15,13 @@ Then, use the following command:
 
 `./check_icmp -H <remote.client.ip.address>`
 
+Example output:
+
+    [root@nagios-a plugins]# 
+    [root@nagios-a plugins]# ./check_icmp -H 10.138.0.4
+    OK - 10.138.0.4: rta 0.335ms, lost 0%|rta=0.335ms;200.000;500.000;0; pl=0%;40;80;; rtmax=1.117ms;;;; rtmin=0.124ms;;;; 
+    [root@nagios-a plugins]# 
+
 The -H flag tells `check_icmp` that a host target is specified by IP address. You can see more options by using this command to display a limited help:
 
 `./check_icmp -h`
