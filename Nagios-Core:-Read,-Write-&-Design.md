@@ -90,3 +90,29 @@ The -H flag tells `check_icmp` that a host target is specified by IP address. Yo
 
 ## Read all of Chapter 2 and outline how you would design your object/config files for a large site.  What components will you need?
 
+This is my current `/etc/nagios` directory:
+
+    [root@nagios-a nagios]# tree
+    .
+    ├── cgi.cfg
+    ├── conf.d
+    │   ├── cacti-a.cfg
+    │   └── test-1-nti320.cfg
+    ├── nagios.cfg
+    ├── nrpe.cfg
+    ├── objects
+    │   ├── commands.cfg
+    │   ├── contacts.cfg
+    │   ├── localhost.cfg
+    │   ├── printer.cfg
+    │   ├── switch.cfg
+    │   ├── templates.cfg
+    │   ├── timeperiods.cfg
+    │   └── windows.cfg
+    ├── passwd
+    └── private
+        └── resource.cfg
+
+For simplicity, I have placed the `.cfg` file in the `/etc/nagios/conf.d` directory to be read by Nagios. So far, I have the `cacti-a.cfg` and `nagios.cfg` files for the remote hosts on my network. The `localhost.cfg` is in the `/etc/nagios/objects` directory for monitoring nagios.
+
+Inside the `/etc/nagios/nagios.cfg` file, there is a section 
