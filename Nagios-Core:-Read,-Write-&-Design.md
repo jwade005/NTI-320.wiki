@@ -115,6 +115,8 @@ This is my current `/etc/nagios` directory:
 
 For simplicity, I have placed the `.cfg` files in the `/etc/nagios/conf.d` directory to be read by Nagios. So far, I have the `cacti-a.cfg` and `nagios.cfg` files for the remote hosts on my network. The `localhost.cfg` is in the `/etc/nagios/objects` directory for monitoring nagios.
 
+## For larger organizations, there are configuration options for a more organized structure. This makes it easier to keep track of files and the locations both physically and in the directories of Nagios itself. 
+
 Inside the `/etc/nagios/nagios.cfg` file, there is a section like the following:
 
     # OBJECT CONFIGURATION FILE(S)
