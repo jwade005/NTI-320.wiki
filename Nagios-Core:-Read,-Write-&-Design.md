@@ -19,4 +19,7 @@ The -H flag tells `check_icmp` that a host target is specified by IP address. Yo
 
 `check_icmp -h`
 
+These procedures can be used to test any Nagios Plugin on a remote host.
+
 ## Read all of Chapter 2 and outline how you would design your object/config files for a large site.  What components will you need?
+
