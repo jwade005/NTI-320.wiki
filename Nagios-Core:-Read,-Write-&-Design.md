@@ -113,6 +113,65 @@ This is my current `/etc/nagios` directory:
     └── private
         └── resource.cfg
 
-For simplicity, I have placed the `.cfg` file in the `/etc/nagios/conf.d` directory to be read by Nagios. So far, I have the `cacti-a.cfg` and `nagios.cfg` files for the remote hosts on my network. The `localhost.cfg` is in the `/etc/nagios/objects` directory for monitoring nagios.
+For simplicity, I have placed the `.cfg` files in the `/etc/nagios/conf.d` directory to be read by Nagios. So far, I have the `cacti-a.cfg` and `nagios.cfg` files for the remote hosts on my network. The `localhost.cfg` is in the `/etc/nagios/objects` directory for monitoring nagios.
 
-Inside the `/etc/nagios/nagios.cfg` file, there is a section 
+Inside the `/etc/nagios/nagios.cfg` file, there is a section like the following:
+
+    # OBJECT CONFIGURATION FILE(S)
+    # These are the object configuration files in which you define hosts,
+    # host groups, contacts, contact groups, services, etc.
+    # You can split your object definitions across several config files
+    # if you wish (as shown below), or keep them all in a single config file.
+
+    # You can specify individual object config files as shown below:
+    cfg_file=/etc/nagios/objects/commands.cfg
+    cfg_file=/etc/nagios/objects/contacts.cfg
+    cfg_file=/etc/nagios/objects/timeperiods.cfg
+    cfg_file=/etc/nagios/objects/templates.cfg
+
+    # Definitions for monitoring the local (Linux) host
+    cfg_file=/etc/nagios/objects/localhost.cfg
+
+    # Definitions for monitoring a Windows machine
+    #cfg_file=/etc/nagios/objects/windows.cfg
+
+    # Definitions for monitoring a router/switch
+    #cfg_file=/etc/nagios/objects/switch.cfg
+
+    # Definitions for monitoring a network printer
+    #cfg_file=/etc/nagios/objects/printer.cfg
+
+
+    # You can also tell Nagios to process all config files (with a .cfg
+    # extension) in a particular directory by using the cfg_dir
+    # directive as shown below:
+
+    #cfg_dir=/etc/nagios/servers
+    #cfg_dir=/etc/nagios/printers
+    #cfg_dir=/etc/nagios/switches
+    #cfg_dir=/etc/nagios/routers
+
+    cfg_dir=/etc/nagios/conf.d
+
+It allows you to specify locations for your object, host, and command definitions. You can also specify directories for types of hosts to be monitored and even locations with host subdirectories. Here is an example of the directory structure:
+
+    [root@nagios-a nagios]# tree
+    .
+    ├── cgi.cfg
+    ├── conf.d
+    │   ├── cacti-a.cfg
+    │   └── test-1-nti320.cfg
+    ├── nagios.cfg
+    ├── nrpe.cfg
+    ├── objects
+    │   ├── commands.cfg
+    │   ├── contacts.cfg
+    │   ├── localhost.cfg
+    │   ├── printer.cfg
+    │   ├── switch.cfg
+    │   ├── templates.cfg
+    │   ├── timeperiods.cfg
+    │   └── windows.cfg
+    ├── passwd
+    └── private
+        └── resource.cfg
