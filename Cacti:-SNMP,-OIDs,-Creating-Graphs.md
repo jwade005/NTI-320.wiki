@@ -120,4 +120,4 @@ This command will generate a lot of output. This is a sample from the beginning 
 
 * **Finally, you can see your graphs by clicking 'Graphs' above the sidebar. The graphs will take a while to populate and there is no way to speed this up. Patience is a virtue....**
 
-![](https://lh3.googleusercontent.com/1464ADlBnLJtK6Qt3uySKyGd0f7uw2ysMVqCQLZd9IJ_Aio87_zKdei4a6CDQmgKX-iQS9RNHiH-TwltCWcuiEwPD4DYvkKII9AtFVSq3GivnKc5aNflTodCaQEmznG--9JR9jk-pU0oZJze7IUrMABRIH_2A6leNXGbYjaDQHKBu3cygd5C9a8IpLJCLPSjP50h9W-X8R0ka0JEFsYEV937KIulwHiloDf2fHVRk21RD71SzjcCSjP3qjphEzn7EQEvqmZUjDzizfvyvWw5iA8L-5BClGSXpqb5t_EZpBtZ91hxPxYWxQjbA8G0eRUnS-8C3rEbfMTxeqYk__G6gnewPJwQjhR4XQPBhBi1KkI1Z1gF2CAoq7WipRQ4xu-c-Z9DJIsEm4fMNt4Jl9pjfgDVf5IIGmsRuEy6146DdsobTgeqdR6R33YXal3_vo2bjzXVd8tQlWs2XF_SDEyh07GhDBOMV2NAbeimu8SgwkUXlMENYx7utDHY8YHIstLW7SmzYp_COLPmJT0qi81GaOJpjim_erFJB2QPLYb_vz8KkN3z8mtVlI5MwyAfkM2EGJizX6nBarHO4Ptf2tVCJrceSr9KsUijViAg16qHCfRI2gdi1vS_obc3N9Eep2mM-4AGh_NPy3_g6Nib3bE0QGo-3drmoMn41YdxEtQt=w2788-h1574-no)
+![](https://plus.google.com/107528559952633726443/posts/RRSd45qvzWV)
