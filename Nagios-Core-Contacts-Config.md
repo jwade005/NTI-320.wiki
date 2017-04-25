@@ -1,4 +1,4 @@
-## `/etc/nagios/objects/contacts.cfg
+## `/etc/nagios/objects/contacts.cfg`
 
     ###############################################################################
     # CONTACTS.CFG - SAMPLE CONTACT/CONTACTGROUP DEFINITIONS
@@ -32,7 +32,7 @@
         contact_name                    nagiosadmin			; Short name of user
         use				                      generic-contact			; Inherit default values from generic-contact template (defined above)
         alias                           Jonathan Admin			; Full name of user
-        email                           wadejonathan005@gmail.com	; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
+        email                           *****@gmail.com	; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
 	service_notification_period             24x7
         service_notification_options            w,u,c,r,f,s
         service_notification_commands           notify-service-by-email
@@ -45,7 +45,7 @@
         contact_name                    cactiadmin                      ; Short name of user
         use                             generic-contact                 ; Inherit default values from generic-contact template (defined above)
         alias                           Cacti Admin	                ; Full name of user
-        email                           jonathan.wade@seattlecolleges.edu       ; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
+        email                           *****@seattlecentral.edu
         service_notification_period             24x7
         service_notification_options            w,u,c,r,f,s
         service_notification_commands           notify-service-by-email
@@ -58,7 +58,7 @@
         contact_name                    centosadmin                      ; Short name of user
         use                             generic-contact                 ; Inherit default values from generic-contact template (defined above)
         alias                           Centos Admin                     ; Full name of user
-        email                           wadejs@icloud.com       ; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
+        email                           *****@icloud.com       ; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
         service_notification_period             24x7
         service_notification_options            w,u,c,r,f,s
         service_notification_commands           notify-service-by-email
@@ -72,7 +72,7 @@
 	contact_name                    high_priority           		; Short name of user
         use	                        generic-contact         	; Inherit default values from generic-contact template (defined above)
         alias                           highpriority             	; Full name of user
-        email                           2066015998@sms.att.net         	; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
+        email                           *******@sms.att.net         	; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
 	      service_notification_period             24x7
         service_notification_options            w,u,c,r,f,s
         service_notification_commands           notify-service-by-email
@@ -85,7 +85,7 @@
         contact_name                    medium_priority           	; Short name of user
         use                             generic-contact         	; Inherit default values from generic-contact template (defined above)
         alias                           mediumpriority            	; Full name of user
-        email                           jwade005@seattlecentral.edu	; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
+        email                           *****@seattlecentral.edu	; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
 	      service_notification_period             24x7
         service_notification_options            w,u,c,r,f,s
         service_notification_commands           notify-service-by-email
@@ -98,7 +98,7 @@
         contact_name                    low_priority           		; Short name of user
         use                             generic-contact         	; Inherit default values from generic-contact template (defined above)
         alias                           lowpriority            		; Full name of user
-        email                           wadejs@icloud.com		; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
+        email                           *****@icloud.com		; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
 	      service_notification_period             24x7
         service_notification_options            w,u,c,r,f,s
         service_notification_commands           notify-service-by-email
@@ -125,7 +125,7 @@
         members                 nagiosadmin
         }
 
-define contactgroup{
+    define contactgroup{
         contactgroup_name       highpriority
         alias                   high
         members                 high_priority
