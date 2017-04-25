@@ -33,12 +33,13 @@
         use				    generic-contact			; Inherit default values from generic-contact template (defined above)
         alias                           Jonathan Admin			; Full name of user
         email                           *****@gmail.com	; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
+        pager                           206-601-5998
 	    service_notification_period             24x7
         service_notification_options            w,u,c,r,f,s
-        service_notification_commands           notify-service-by-email
+        service_notification_commands           notify-service-by-email,notify-service-by-pager
         host_notification_period                24x7
         host_notification_options               d,u,r,f,s
-        host_notification_commands              notify-host-by-email
+        host_notification_commands              notify-host-by-email,notify-service-by-pager
         }
 
     define contact{
@@ -46,12 +47,13 @@
         use                             generic-contact                 ; Inherit default values from generic-contact template (defined above)
         alias                           Cacti Admin	                ; Full name of user
         email                           *****@seattlecentral.edu
+        pager                           ***-***-****
         service_notification_period             24x7
         service_notification_options            w,u,c,r,f,s
-        service_notification_commands           notify-service-by-email
+        service_notification_commands           notify-service-by-email,notify-service-by-pager
         host_notification_period                workhours
         host_notification_options               d,u,r,f,s
-        host_notification_commands              notify-host-by-email
+        host_notification_commands              notify-host-by-email,notify-service-by-pager
         }
 
     define contact{
@@ -59,12 +61,13 @@
         use                             generic-contact                 ; Inherit default values from generic-contact template (defined above)
         alias                           Centos Admin                     ; Full name of user
         email                           *****@icloud.com       ; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
+        pager                           ***-***-****
         service_notification_period             24x7
         service_notification_options            w,u,c,r,f,s
-        service_notification_commands           notify-service-by-email
+        service_notification_commands           notify-service-by-email,notify-service-by-pager
         host_notification_period                workhours
         host_notification_options               d,u,r,f,s
-        host_notification_commands              notify-host-by-email
+        host_notification_commands              notify-host-by-email,notify-service-by-pager
         }
 
 
@@ -73,12 +76,13 @@
         use	                        generic-contact         	; Inherit default values from generic-contact template (defined above)
         alias                           highpriority             	; Full name of user
         email                           *******@sms.att.net         	; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
+        pager                           ***-***-****
 	      service_notification_period             24x7
         service_notification_options            w,u,c,r,f,s
-        service_notification_commands           notify-service-by-email
+        service_notification_commands           notify-service-by-email,notify-service-by-pager
         host_notification_period                24x7
         host_notification_options               d,u,r,f,s
-        host_notification_commands              notify-host-by-email
+        host_notification_commands              notify-host-by-email,notify-service-by-pager
         }
 
     define contact{
