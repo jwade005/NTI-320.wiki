@@ -12,6 +12,8 @@
 
 ### * turn on 2-step authentication in gmail
 
+Google requires that 2-step authentication be active in order to use the "app password" feature.
+
 ### * request an "app password" from google: 
 
 `https://support.google.com/accounts/answer/185833`
