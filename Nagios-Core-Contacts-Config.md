@@ -30,7 +30,7 @@
 
     define contact{
         contact_name                    nagiosadmin			; Short name of user
-        use				generic-contact			; Inherit default values from generic-contact template (defined above)
+        use				   generic-contact			; Inherit default values from generic-contact template (defined above)
         alias                           Jonathan Admin			; Full name of user
         email                           *****@gmail.com	; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
 	service_notification_period             24x7
