@@ -30,7 +30,7 @@
 
     define contact{
         contact_name                    nagiosadmin			; Short name of user
-        use				                      generic-contact			; Inherit default values from generic-contact template (defined above)
+        use				generic-contact			; Inherit default values from generic-contact template (defined above)
         alias                           Jonathan Admin			; Full name of user
         email                           *****@gmail.com	; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
 	service_notification_period             24x7
@@ -154,7 +154,7 @@
         host_name               cacti-a
         alias                   cacti-a
         address                 10.138.0.4
-	      contacts		            cactiadmin,high_priority,medium_priority,low_priority
+	contacts		cactiadmin,high_priority,medium_priority,low_priority
         }
 
     ###############################################################################
@@ -185,7 +185,7 @@
         service_description             HTTP
         check_command                   check_http
         notifications_enabled           0
-	      contact_groups	      		admins,highpriority
+	contact_groups	      		admins,highpriority
         contacts	                cactiadmin,high_priority
         }
 
@@ -197,9 +197,9 @@
         use                             generic-service         ; Name of service template to use
         host_name                       cacti-a
         service_description             Root Partition
-        check_command			              check_nrpe!check_disk!20%!10%!/
-     	  contact_groups			admins,mediumpriority
-        contacts			      cactiadmin,medium_priority
+        check_command			check_nrpe!check_disk!20%!10%!/
+     	contact_groups			admins,mediumpriority
+        contacts			cactiadmin,medium_priority
 
 	}
 
@@ -211,9 +211,9 @@
         use                             generic-service         ; Name of service template to use
         host_name                       cacti-a
         service_description             Current Users
-        check_command			              check_nrpe!check_users!20!50
+        check_command			check_nrpe!check_users!20!50
         contact_groups			lowpriority
-	      contacts	      		low_priority
+	contacts	      		low_priority
 	}
 
 
@@ -225,9 +225,9 @@
         use                             generic-service         ; Name of service template to use
         host_name                       cacti-a
         service_description             Total Processes
-        check_command			              check_nrpe!check_procs!250!400!RSZDT
-        contact_groups			            mediumpriority
-	      contacts			                  medium_priority
+        check_command			check_nrpe!check_procs!250!400!RSZDT
+        contact_groups			mediumpriority
+	contacts			medium_priority
 	}
 
     # Define a service to check the load on the cacti-a machine.
@@ -236,9 +236,9 @@
         use                             generic-service         ; Name of service template to use
         host_name                       cacti-a
         service_description             Current Load
-        check_command			              check_nrpe!check_load!5.0,4.0,3.0!10.0,6.0,4.0
-        contact_groups			            mediumpriority
-	      contacts			                  medium_priority
+        check_command			check_nrpe!check_load!5.0,4.0,3.0!10.0,6.0,4.0
+        contact_groups			mediumpriority
+	contacts			medium_priority
 	}
 
     # Define a service to check SSH on the cacti-a machine.
@@ -248,10 +248,10 @@
         use                             generic-service         ; Name of service template to use
         host_name                       cacti-a
         service_description             SSH
-        check_command			              check_ssh
-        notifications_enabled		        0
-        contact_groups			            lowpriority
-	      contacts			                  low_priority
+        check_command			check_ssh
+        notifications_enabled		0
+        contact_groups			lowpriority
+	contacts			low_priority
 	}
 
     # define service to check memory usage
@@ -261,8 +261,8 @@
         host_name                      cacti-a
         service_description            Check RAM
         check_command                  check_nrpe!check_mem
-	      contact_groups			admins,highpriority,mediumpriority
-	      contacts			      cactiadmin,high_priority, medium_priority
+	contact_groups		       admins,highpriority,mediumpriority
+	contacts		       cactiadmin,high_priority, medium_priority
 	}
 
 
@@ -277,7 +277,7 @@
         host_name               test-1
         alias                   test-1-nti320
         address                 10.138.0.3
-	      contacts		            centosadmin,high_priority,medium_priority,low_priority
+	contacts		centosadmin,high_priority,medium_priority,low_priority
         }
 
     ###############################################################################
@@ -295,8 +295,8 @@
         host_name                       test-1
         service_description             PING
         check_command                   check_ping!100.0,20%!500.0,60%
-	      contact_groups			            admins,highpriority,mediumpriority,lowpriority
-	      contacts               		      centosadmin,high_priority,medium_priority,low_priority
+	contact_groups			admins,highpriority,mediumpriority,lowpriority
+	contacts               		centosadmin,high_priority,medium_priority,low_priority
 	}
 
     # Define a service to check HTTP on the test-1-nti-320 machine.
@@ -307,8 +307,8 @@
         host_name                       test-1
         service_description             HTTP
         check_command                   check_http
-	      contact_groups			            admins,highpriority
-        contacts	                      centosadmin,high_priority
+	contact_groups			admins,highpriority
+        contacts	                centosadmin,high_priority
 	}
 
     # Define a service to check the disk space of the root partition
@@ -319,9 +319,9 @@
         use                             generic-service         ; Name of service template to use
         host_name                       test-1
         service_description             Root Partition
-        check_command			              check_nrpe!check_disk!20%!10%!/
-	      contact_groups			            admins,mediumpriority
-        contacts			                  centosadmin,medium_priority
+        check_command			check_nrpe!check_disk!20%!10%!/
+	contact_groups			admins,mediumpriority
+        contacts			centosadmin,medium_priority
 	}
 
 
@@ -333,9 +333,9 @@
         use                             generic-service         ; Name of service template to use
         host_name                       test-1
         service_description             Current Users
-        check_command			              check_nrpe!check_users!20!50
-        contact_groups			            lowpriority
-	      contacts			                  low_priority
+        check_command			check_nrpe!check_users!20!50
+        contact_groups			lowpriority
+	contacts			low_priority
 	}
 
 
@@ -347,9 +347,9 @@
         use                             generic-service         ; Name of service template to use
         host_name                       test-1
         service_description             Total Processes
-        check_command			              check_nrpe!check_procs!250!400!RSZDT
-        contact_groups			            mediumpriority
-	      contacts			                  medium_priority
+        check_command			check_nrpe!check_procs!250!400!RSZDT
+        contact_groups			mediumpriority
+	contacts			medium_priority
 	}
 
 
@@ -359,9 +359,9 @@
         use                             generic-service         ; Name of service template to use
         host_name                       test-1
         service_description             Current Load
-        check_command			              check_nrpe!check_load!5.0,4.0,3.0!10.0,6.0,4.0
-        contact_groups			            mediumpriority
-	      contacts			                  medium_priority
+        check_command			check_nrpe!check_load!5.0,4.0,3.0!10.0,6.0,4.0
+        contact_groups			mediumpriority
+	contacts			medium_priority
 	}
 
 
@@ -372,10 +372,10 @@
         use                             generic-service         ; Name of service template to use
         host_name                       test-1
         service_description             SSH
-        check_command			              check_ssh
-        notifications_enabled		        0
-        contact_groups			            lowpriority
-	      contacts			                  low_priority
+        check_command			check_ssh
+        notifications_enabled		0
+        contact_groups			lowpriority
+	contacts			low_priority
 	}
 
     # define service to check memory usage
@@ -385,6 +385,6 @@
         host_name                      test-1
         service_description            Check RAM
         check_command                  check_nrpe!check_mem
-	      contact_groups			           admins,highpriority,mediumpriority
-	      contacts			                 centosadmin,high_priority, medium_priority
+	contact_groups		       admins,highpriority,mediumpriority
+	contacts		       centosadmin,high_priority, medium_priority
 	}
