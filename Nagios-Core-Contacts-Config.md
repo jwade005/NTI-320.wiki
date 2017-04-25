@@ -33,7 +33,7 @@
         use				    generic-contact			; Inherit default values from generic-contact template (defined above)
         alias                           Jonathan Admin			; Full name of user
         email                           *****@gmail.com	; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
-        pager                           206-601-5998
+        pager                           ***-***-****
 	    service_notification_period             24x7
         service_notification_options            w,u,c,r,f,s
         service_notification_commands           notify-service-by-email,notify-service-by-pager
