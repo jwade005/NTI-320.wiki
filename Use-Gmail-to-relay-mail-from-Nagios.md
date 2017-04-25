@@ -12,7 +12,9 @@
 
 ### * turn on 2-step authentication in gmail
 
-### * request an "app password" from google: `https://support.google.com/accounts/answer/185833`
+### * request an "app password" from google: 
+
+`https://support.google.com/accounts/answer/185833`
 
 ### * create `/etc/postfix/sasl_passwd` file with the following contents:
 
