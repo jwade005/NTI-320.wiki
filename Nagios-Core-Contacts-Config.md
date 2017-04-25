@@ -29,11 +29,11 @@
     # template which is defined elsewhere.
 
     define contact{
-            contact_name                    nagiosadmin			; Short name of user
-     use				                      generic-contact			; Inherit default values from generic-contact template (defined above)
+        contact_name                    nagiosadmin			; Short name of user
+        use				                      generic-contact			; Inherit default values from generic-contact template (defined above)
         alias                           Jonathan Admin			; Full name of user
         email                           wadejonathan005@gmail.com	; <<***** CHANGE THIS TO YOUR EMAIL ADDRESS ******
-	      service_notification_period             24x7
+	service_notification_period             24x7
         service_notification_options            w,u,c,r,f,s
         service_notification_commands           notify-service-by-email
         host_notification_period                24x7
@@ -41,7 +41,7 @@
         host_notification_commands              notify-host-by-email
         }
 
-define contact{
+    define contact{
         contact_name                    cactiadmin                      ; Short name of user
         use                             generic-contact                 ; Inherit default values from generic-contact template (defined above)
         alias                           Cacti Admin	                ; Full name of user
@@ -54,7 +54,7 @@ define contact{
         host_notification_commands              notify-host-by-email
         }
 
-define contact{
+    define contact{
         contact_name                    centosadmin                      ; Short name of user
         use                             generic-contact                 ; Inherit default values from generic-contact template (defined above)
         alias                           Centos Admin                     ; Full name of user
@@ -68,7 +68,7 @@ define contact{
         }
 
 
-define contact {
+    define contact {
 	contact_name                    high_priority           		; Short name of user
         use	                        generic-contact         	; Inherit default values from generic-contact template (defined above)
         alias                           highpriority             	; Full name of user
@@ -81,7 +81,7 @@ define contact {
         host_notification_commands              notify-host-by-email
         }
 
-define contact{
+    define contact{
         contact_name                    medium_priority           	; Short name of user
         use                             generic-contact         	; Inherit default values from generic-contact template (defined above)
         alias                           mediumpriority            	; Full name of user
@@ -94,7 +94,7 @@ define contact{
         host_notification_commands              notify-host-by-email
         }
 
-define contact{
+    define contact{
         contact_name                    low_priority           		; Short name of user
         use                             generic-contact         	; Inherit default values from generic-contact template (defined above)
         alias                           lowpriority            		; Full name of user
@@ -108,18 +108,18 @@ define contact{
    	}
 
 
-###############################################################################
-###############################################################################
-#
-# CONTACT GROUPS
-#
-###############################################################################
-###############################################################################
+    ###############################################################################
+    ###############################################################################
+    #
+    # CONTACT GROUPS
+    #
+    ###############################################################################
+    ###############################################################################
 
-# We only have one contact in this simple configuration file, so there is
-# no need to create more than one contact group.
+    # We only have one contact in this simple configuration file, so there is
+    # no need to create more than one contact group.
 
-define contactgroup{
+    define contactgroup{
         contactgroup_name       admins
         alias                   Nagios Administrators
         members                 nagiosadmin
@@ -131,14 +131,14 @@ define contactgroup{
         members                 high_priority
         }
 
-define contactgroup{
+    define contactgroup{
         contactgroup_name       mediumpriority
         alias                   medium
         members                 medium_priority
         }
 
-define contactgroup{
+    define contactgroup{
 	     contactgroup_name	     lowpriority
-	     alias			             low
-	     members			           low_priority
+	     alias	             low
+	     members		     low_priority
 	}
