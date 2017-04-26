@@ -41,6 +41,8 @@ To
 
     yum -y install cyrus-sasl cyrus-sasl-plain
 
+### * Make sure you are using postfix and not sendmail. Easiest way to get rid of sendmail: `yum -y remove sendmail`
+
 ### * restart postfix
 
     systemctl restart postfix
