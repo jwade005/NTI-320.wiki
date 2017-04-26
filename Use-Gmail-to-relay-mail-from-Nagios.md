@@ -49,6 +49,8 @@ To
 
 ### * change `admin_email` on line 1181 of `nagios.cfg` to match your gmail address
 
+### * in the `/etc/nagios/objects/commands.cfg` file, add `/usr/bin/mail -r $ADMINEMAIL$ -s` the "-r $ADMINEMAIL$" into the notify-by-email commands
+
 ### * send test email
 
     echo "Test mail from postfix" | mail -s "Test Postfix" <your_email_address>@gmail.com
