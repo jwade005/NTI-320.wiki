@@ -47,7 +47,7 @@ To
 
     systemctl restart postfix
 
-### * change `admin_email` on line 1181 of `nags.cfg` to match your gmail address
+### * change `admin_email` on line 1181 of `nagios.cfg` to match your gmail address
 
 ### * send test email
 
