@@ -47,6 +47,8 @@ To
 
     systemctl restart postfix
 
+### * change `admin_email` on line 1181 of `nags.cfg` to match your gmail address
+
 ### * send test email
 
     echo "Test mail from postfix" | mail -s "Test Postfix" <your_email_address>@gmail.com
