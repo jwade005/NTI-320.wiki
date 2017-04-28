@@ -28,6 +28,11 @@ Using ‘yumdownloader‘ command we can easily download rpm package along with 
 
     # yumdownloader <package_name>
 
+–destdir option in yumdownloader command is used to specify the path of directory where we want to save the downloaded rpms.
+–resolve option in yumdownloader will resolve the dependency and will download the required packages.
+
+    Example: # yumdownloader <package_name> --destdir /path/to/directory --resolve
+
 From now on, whenever you use 'yum' to download packages, it will attempt to download source files. 
 To disable this, use the following command:
 
