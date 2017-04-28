@@ -44,3 +44,11 @@ Directory Structure after RPM-Build install:
     drwxrwxr-x. 2 Jonathan Jonathan    6 Apr 28 17:09 SPECS
     drwxrwxr-x. 2 Jonathan Jonathan    6 Apr 28 17:09 SRPMS
     [Jonathan@rpm-a rpmbuild]$ 
+
+Make sure you build the RPM server with lots of disk space. Minimum 50GB.
+
+    [Jonathan@rpm-a ~]$ df -h
+    Filesystem      Size  Used Avail Use% Mounted on
+    /dev/sda1        50G  1.6G   49G   4% /
+    
+After the installs, there will be around 49G available.
