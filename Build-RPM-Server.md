@@ -1,3 +1,4 @@
+![](http://phpwazo.com/wp-content/uploads/2016/02/RPM_Package.jpg)
 # Build RPM Server for Centos 7
 
 ## It's a best practice to use an underprivileged user and sudo for the stuff that requires privilege.
@@ -26,4 +27,3 @@
     drwxrwxr-x. 2 Jonathan Jonathan    6 Apr 28 17:09 SPECS
     drwxrwxr-x. 2 Jonathan Jonathan    6 Apr 28 17:09 SRPMS
     [Jonathan@rpm-a rpmbuild]$ 
-
