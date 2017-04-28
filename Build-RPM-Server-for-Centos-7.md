@@ -24,6 +24,11 @@
 
     Save and Close the file.
 
+From now on, whenever you use 'yum' to download packages, it will attempt to download source files. 
+To disable this, use the following command:
+
+    sudo yum -y install <package name> --disablerepo=rhel-src
+
 ## Ready to download some source and build some packages!!! 
 
 Directory Structure after RPM-Build install:
