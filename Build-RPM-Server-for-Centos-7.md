@@ -91,7 +91,7 @@ The spec file usually consists of the following different sections:
     Vendor:         jwade005 NTI320 SCC
     Source:         http://github.com/nagios/plugins/check_nrpe/%{name}-%{version}.tar.gz
     Prefix:         %{_prefix}
-    Packager: 	    Jonathan
+    Packager: 	Jonathan
     BuildRoot:      %{_tmppath}/%{name}-root
 
     %description
