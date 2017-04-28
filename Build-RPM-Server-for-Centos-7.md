@@ -29,7 +29,7 @@ To disable this, use the following command:
 
     sudo yum -y install <package name> --disablerepo=rhel-src
 
-## Ready to download some source code and build some packages!!! 
+## Ready to downloa source code and build some packages!!! 
 
 Directory Structure after RPM-Build install:
 
