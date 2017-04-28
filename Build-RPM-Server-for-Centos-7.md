@@ -24,6 +24,10 @@
 
     Save and Close the file.
 
+Using ‘yumdownloader‘ command we can easily download rpm package along with its dependencies, as its name suggest it will not install the package but only downloads. In other words we can say yumdownloader is a utility for downloading RPMs from yum repositories.
+
+    # yumdownloader <package_name>
+
 From now on, whenever you use 'yum' to download packages, it will attempt to download source files. 
 To disable this, use the following command:
 
