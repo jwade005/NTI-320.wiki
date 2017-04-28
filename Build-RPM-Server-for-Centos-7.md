@@ -13,7 +13,7 @@
         5  sudo yum -y install make
         6  sudo yum -y install yum-utils # This Package includes utilities that make yum easier and more powerful to use!
     # Create the following file and add some code to it
-        7  vim /etc/yum.repos.d/srpm.repo
+        7  sudo vim /etc/yum.repos.d/srpm.repo
 
     [rhel-src]
     name=Red Hat Enterprise Linux $releasever - $basearch - Source
@@ -24,11 +24,9 @@
 
     Save and Close the file.
 
-   Just kidding.... you have to use sudo to create, edit, and write this file. ![](http://emojipedia-us.s3.amazonaws.com/cache/ab/c1/abc1b68e04c5ceffbe7981cb86e2b320.png)
+## Ready to download some source and build some packages!!! 
 
-        8  sudo vim /etc/yum.repos.d/srpm.repo
-        9  history
-
+Directory Structure after RPM-Build install:
 
     [Jonathan@rpm-a ~]$ cd rpmbuild
     [Jonathan@rpm-a rpmbuild]$ ls -l -all
