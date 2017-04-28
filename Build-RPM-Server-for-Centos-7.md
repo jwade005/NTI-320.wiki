@@ -24,7 +24,7 @@
 
     Save and Close the file.
 
-   Just kidding.... you have to use sudo to create, edit, and write this file.
+   Just kidding.... you have to use sudo to create, edit, and write this file. ![](http://emojipedia-us.s3.amazonaws.com/cache/ab/c1/abc1b68e04c5ceffbe7981cb86e2b320.png)
 
         8  sudo vim /etc/yum.repos.d/srpm.repo
         9  history
