@@ -13,12 +13,55 @@
         5  sudo yum -y install make
         6  sudo yum -y install yum-utils # This Package includes utilities that make yum easier and more powerful to use!
     # Create the following file and add some code to it
-        7  sudo vim /etc/yum.repos.d/srpm.repo
+        7  sudo vim /etc/yum.repos.d/CentOS-Sources.repo and enable the repos for access to source packages
+
+    # CentOS-Sources.repo
+    #
+    # The mirror system uses the connecting IP address of the client and the
+    # update status of each mirror to pick mirrors that are updated to and
+    # geographically close to the client.  You should use this for CentOS updates
+    # unless you are manually picking other mirrors.
+    #
+    # If the mirrorlist= does not work for you, as a fall back you can try the 
+    # remarked out baseurl= line instead.
+    #
+    #
+
+    [base-source]
+    name=CentOS-$releasever - Base Sources
+    baseurl=http://vault.centos.org/centos/$releasever/os/Source/
+    gpgcheck=1
+    enabled=1     <----HERE change from 0 to 1
+    gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-7
+
+    #released updates 
+    [updates-source]
+    name=CentOS-$releasever - Updates Sources
+    baseurl=http://vault.centos.org/centos/$releasever/updates/Source/
+    gpgcheck=1
+    enabled=1     <----HERE change from 0 to 1
+    gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-7
+
+    #additional packages that may be useful
+    [extras-source]
+    name=CentOS-$releasever - Extras Sources
+    baseurl=http://vault.centos.org/centos/$releasever/extras/Source/
+    gpgcheck=1
+    enabled=1     <----HERE change from 0 to 1
+    gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-7
+
+    #additional packages that extend functionality of existing packages
+    [centosplus-source]
+    name=CentOS-$releasever - Plus Sources
+    baseurl=http://vault.centos.org/centos/$releasever/centosplus/Source/
+    gpgcheck=1
+    enabled=1     <----HERE change from 0 to 1
+    gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-CentOS-7
 
     [rhel-src]
     name=Red Hat Enterprise Linux $releasever - $basearch - Source
     baseurl=ftp://ftp.redhat.com/pub/redhat/linux/enterprise/$releasever/en/os/SRPMS/
-    enabled=1
+    enabled=1     <----HERE change from 0 to 1
     gpgcheck=1
     gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
 
