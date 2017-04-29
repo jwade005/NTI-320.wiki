@@ -114,6 +114,8 @@ The spec file usually consists of the following different sections:
     Release:        1%{?dist}
     Summary:        Wannabe SPEC file
     License:        GPL
+    URL:            http://github.com/jwade005
+    Vendor:         Jonathan
     Source0:        beta
 
     Preamble -- The preamble section contains information about the package being built and define any dependencies to the package. In general, the preamble consists of entries, one per line, that start with a tag followed by a colon, and then some information.
