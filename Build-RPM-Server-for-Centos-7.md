@@ -115,7 +115,6 @@ The spec file usually consists of the following different sections:
     Summary:        Wannabe SPEC file
     License:        GPL
     Source0:        beta
-    %description    A baby spec file that wants to grow up and be a REAL spec file.
 
     Preamble -- The preamble section contains information about the package being built and define any dependencies to the package. In general, the preamble consists of entries, one per line, that start with a tag followed by a colon, and then some information.
 
@@ -124,10 +123,11 @@ The spec file usually consists of the following different sections:
     %setup -- which removes any previous builds, untar the source files and changes the ownership of the files. You can also use sh scripts under %prep section to perform this action but %setup macro simplifies the process by using predefined sh scripts.
 
     %description -- the description section usually contains description about the package.
+    %description    A baby spec file that wants to grow up and be a REAL spec file.
 
     %build -- This is the section that is responsible for performing the build. Usually the %build section is an sh script.
 
-    %install -- the % install section is also executed as sh script just like %prep and %build. This is the step that is used for the installation.
+    %install -- the %install section is also executed as sh script just like %prep and %build. This is the step that is used for the installation.
 
     %files -- This section contains the list of files that are part of the package. If the files are not part of the %files section then it wont be available in the package. Complete paths are required and you can set the attributes and ownership of the files in this section.
 
