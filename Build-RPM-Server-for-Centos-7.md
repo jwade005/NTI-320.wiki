@@ -109,6 +109,7 @@ The spec file usually consists of the following different sections:
 
 ## Sample .SPEC file in planning phase >>> 
 
+### This section of the spec file is called the "header"
     Name:           beta_spec
     Version:        1.0.0
     Release:        1%{?dist}
@@ -118,6 +119,7 @@ The spec file usually consists of the following different sections:
     Vendor:         Jonathan
     Source0:        beta
 
+### This section of the spec file is where all the work is done by rpm
     Preamble -- The preamble section contains information about the package being built and define any dependencies to the package. In general, the preamble consists of entries, one per line, that start with a tag followed by a colon, and then some information.
 
     %prep -- In this section, we prepare the software for building process. Any previous builds are removed during this process and the source file(.tar) file is expanded, etc.
