@@ -117,7 +117,7 @@ The spec file usually consists of the following different sections:
     License:        GPL
     URL:            http://github.com/jwade005
     Vendor:         Jonathan
-    Source0:        beta
+    Source0:        tar.gz	---> tar ball of the source code from the SOURCES directory or a URL 
 
     Requires:		---> defines the dependencies of the package after installation 
     BuildRequires:	---> defines the dependencies to build the package  
@@ -139,9 +139,23 @@ For the nrpe rpm package we are not using the Preamble or %prep sections in our 
 %setup grabs the tar file from SOURCES and untars it in the BUILD directory. This is also where code is compiled if necessary. `%setup -q`
 
     %build -- This is the section that is responsible for performing the build. Usually the %build section is an sh script.
+This is where binaries are compiled, if necessary. This step takes place in the BUILDROOT directory.
 
-    %install -- the %install section is also executed as sh script just like %prep and %build. This is the step that is used for the installation.
+    %install -- the %install section is also executed as sh script just like %prep and %build. This is the step that is 
+                used for the installation.
+This step also takes place in the BUILDROOT directory. Sets up the chroot environment and copies files to the environment.
+### The CHROOT environment:
 
-    %files -- This section contains the list of files that are part of the package. If the files are not part of the %files section then it wont be available in the package. Complete paths are required and you can set the attributes and ownership of the files in this section.
+Chroot is an operation that changes the apparent root directory for the current running process and their children. A program that is run in such a modified environment cannot access files and commands outside that environmental directory tree. This modified environment is called a chroot jail. -- Change root - ArchWiki -https://wiki.archlinux.org/index.php/change_root
 
-    %clean -- This section instructs the RPM to clean up any files that are not part of the application’s normal build area. Lets say for an example, If the application creates a temporary directory structure in /tmp/ as part of its build, it will not be removed. By adding a sh script in %clean section, the directory can be removed after the build process is completed.
+***** The RPM is packaged here *****
+
+    %files -- This section contains the list of files that are part of the package. If the files are not part of the 
+              %files section then it wont be available in the package. Complete paths are required and you can set 
+              the attributes and ownership of the files in this section.
+This section lists all the files in the RPM and where they will be installed on the client system.
+
+    %clean -- This section instructs the RPM to clean up any files that are not part of the application’s normal build 
+              area. Lets say for an example, If the application creates a temporary directory structure in /tmp/ as part 
+              of its build, it will not be removed. By adding a sh script in %clean section, the directory can be 
+              removed after the build process is completed.
