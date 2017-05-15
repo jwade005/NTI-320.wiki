@@ -119,7 +119,7 @@ The spec file usually consists of the following different sections:
     Vendor:         Jonathan
     Source0:        tar.gz	---> tar ball of the source code from the SOURCES directory or a URL 
 
-    Requires:		---> defines the dependencies of the package after installation 
+    Requires:	---> defines the dependencies of the package after installation 
     BuildRequires:	---> defines the dependencies to build the package  
 
     %description -- the description section usually contains description about the package.
