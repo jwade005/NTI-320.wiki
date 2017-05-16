@@ -159,3 +159,11 @@ This section lists all the files in the RPM and where they will be installed on 
               area. Lets say for an example, If the application creates a temporary directory structure in /tmp/ as part 
               of its build, it will not be removed. By adding a sh script in %clean section, the directory can be 
               removed after the build process is completed.
+
+## Use the following command to build the rpm package:
+
+`rpm build -bb <package_name> <dir_or_file_to_be_packaged>`
+
+After building the package, the directory structure will look like the following:
+
+![]https://lh3.googleusercontent.com/iPTW5Rn3ooLOzKHv6PGQ945miJ1N9nk2AEjiNUSedothJuofw02YaX1X70_iRPED6omcREGu6BZcNAc2OWSVWh0UYskmwHgKeBFTaY9xJEKjlIuOlTqGw9xB-uJzyLEh1ADERyd4tjqYnovNMLmAjtAPbxBzBerzSD-PM-OvLZNY1iaU6zN1Gq5jrIgJeTyYrO0oUg7GQ6t0kZ2j0HG5QnClJ_j5jtcv-uRW1_5vCjZgSv-hZnYGSE1XUPq9QRQcUbEOBNVkZO-ObN0Jrw2cjKVoXcwMcJd8afvvq3tsDpc-CuyfvUQm9H-TYDs5wH60WIVeCJhyPXjwCXmZgoqEiEfi46T9b83buSb7NRuuE8VW4dXZ-TJwC81poWDUZe5vYMQqNIsuDXBQDm8R6Xliq9t4hxp5EAJ5HWQs6Jee9Q8fgmD9B5nFJGoOxsYeIPbFe6p4xYFwGMw4XsJiBpSIYDFVp2jRoik1wuoxCeKORwAKGCu-R4g6RNIja7O0nR1QQZ_o8WEjiBtWWjwHxlXXU26_I2huGEd3HsCmXyLUsnb2n7ZTPFLtGoFXmIMF0nU0hlDfcyvH13TASkFAPdsQJTjdZjzgTZlAaL0Q1Wjej6MRk-vm_q4=w1070-h1118-no
