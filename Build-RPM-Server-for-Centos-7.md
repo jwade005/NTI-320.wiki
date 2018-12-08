@@ -1,5 +1,4 @@
-![](http://phpwazo.com/wp-content/uploads/2016/02/RPM_Package.jpg 
-![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx_Ag7POoEfgMX3iORxzdR2_6014mW-VWcOPW8T2ylzjRURrLRTA)
+![](http://phpwazo.com/wp-content/uploads/2016/02/RPM_Package.jpg)![](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTx_Ag7POoEfgMX3iORxzdR2_6014mW-VWcOPW8T2ylzjRURrLRTA)
 ## It's a best practice to use an underprivileged user and sudo for the stuff that requires privilege.
 ### You NEVER, ever, ever, ever want to build RPM packages as root. Doing so may damage your system. `[insert sad face]`
 
